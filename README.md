@@ -189,6 +189,7 @@ _Apps that showcase the power of the Frappe Framework_
 #### Payments
 
 - [Banking API Integration](https://github.com/aerele/bank_api_integration) - Bank API Integration for ERPNext.
+- [Blokbay Stablecoin Invoices](https://github.com/blokbay/erpnext-stablecoin-invoices) - USDC/USDT payment link on Sales Invoices (form, print format and email); a signed webhook creates the Payment Entry once paid.
 - [ERPNextFinTS](https://github.com/jHetzer/erpnextfints) - FinTS Connector for ERPNext.
 - [HDFC Bank Integration](https://github.com/resilient-tech/bank_integration) - Unofficial API to handle bank transactions using ERPNext.
 - [Paymob Integration](https://github.com/NotAbdelrahmanelsayed/paymob_integration) - Lets customers pay ERPNext invoices via Paymob (card/wallet). Webhook-verified payments auto-create Payment Entries and reconcile Payment Requests — no manual marking-as-paid.
