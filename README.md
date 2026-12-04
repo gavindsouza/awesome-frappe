@@ -64,16 +64,17 @@ _Apps that showcase the power of the Frappe Framework_
 - [AuMMS](https://github.com/efeone/aumms) - Aurum Manufacturing Management System for Gold Manufacturing.
 - [Cargo Management](https://github.com/AgileShift/cargo_management) - Package Management App for ERPNext.
 - [Clefincode Chat](https://github.com/clefincode/clefincode_chat) - ERPNext/Frappe Business Chat: A self-hosted communication solution.
-- [CRM](https://github.com/frappe/crm) - Fully featured, open source CRM.
 - [DeskAllocationSystem](https://github.com/yashtilala412/Desk_Allocation_System) - A gamified office management app for Frappe/ERPNext that automates quarterly team seating shuffles with a randomized desk-to-employee distribution engine.
 - [Discipline HR](https://github.com/cre8tivMaxx/discipline_hr) - Advanced attendance discipline, grace management and automated payroll penalties for ERPNext HRMS
 - [Education](https://github.com/frappe/education) - Open source education / school management system.
 - [ERPNext](https://erpnext.com) - Open source full-featured business management system.
 - [Expenses](https://github.com/kid1194/erpnext_expenses) - An expenses management module for ERPNext.
 - [FiMax](https://github.com/YefriTavarez/fimax) - Loan Management and Repayment Scheduling for ERPNext.
+- [Frappe CRM](https://frappe.io/crm) - Open-source CRM for managing leads, deals and customer conversations.
 - [Frappe Helpdesk](https://frappe.io/helpdesk) -  Well designed, open-source ticketing system.
 - [Frappe HR](http://frappehr.com/) - An Open Source HRMS for Frappe Ecosystem.
 - [Frappe Insights](https://github.com/frappe/insights) -  Free and Open Source Data Analytics Tool for your Frappe Apps
+- [Frappe Learning](https://frappe.io/learning) - Open-source learning management system for creating courses, running batches and issuing certificates.
 - [Gameplan](https://github.com/frappe/gameplan/) - Delightful, open-source, work communication tool for remote teams.
 - [Healthcare](https://github.com/frappe/healthcare) - An open source management system crafted for the medical industry.
 - [Hospitality](https://github.com/frappe/hospitality) - Hospitality app for ERPNext to manage hotels & restaurants.
@@ -86,7 +87,6 @@ _Apps that showcase the power of the Frappe Framework_
 - [PDC Management](https://github.com/vinaymishraofficial/pdc_management) - Post-dated and current cheque management for ERPNext: receive, issue, deposit, clear, bounce, return and replace cheques, with the correct journal entry posted at every step. Includes bounce handling, multi-currency, a daily digest and cheque maturity/bounce reports. Frappe v15/v16, MIT licensed.
 - [PropMS](https://github.com/aakvatech/PropMS) - Property Management Solution Powered on ERPNext by Aakvatech.
 - [Restaurant](https://github.com/quantumbitcore/erpnext-restaurant) - Restaurant App for ERPNext.
-- [School](https://github.com/frappe/lms) - The Learning Management System (LMS) that powers [mon.school](https://mon.school) & [frappe.school](https://frappe.school).
 - [ServiceMS](https://github.com/aakvatech/servicems) - Service Management System for ERPNext by Aakvatech.
 - [Stone Warehouse](https://github.com/finbyz/stonewarehouse) - Manage batch wise balance, especially setup for a ceramic tiles vendor.
 - [UPH (Unified Party Hub)](https://github.com/Sendipad/uph) - A comprehensive master data hub for managing parties in ERPNext. Provides unified party profiles, enable easy multicurrency support, relationships, multi party roles, validations, and advanced master-data governance inspired by SAP BP and Oracle Tca.
