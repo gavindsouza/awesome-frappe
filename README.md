@@ -119,6 +119,7 @@ _Apps that showcase the power of the Frappe Framework_
 - [Frappe Dynamic OG](https://github.com/NagariaHussain/frappe_dynamic_og) - Dynamic OG Image Generation in Frappe Sites.
 - [Frappe Private Attachments](https://github.com/shridarpatil/frappe_private_attachments) - Make all frappe attachments as private by default.
 - [Frappe PWA](https://github.com/Monogramm/frappe_pwa) - PWA setup for Frappe website.
+- [Frappe Vault](https://github.com/lubusIN/frappe-vault) - Self-hosted credential and password manager for Frappe with encrypted storage, a Vue 3 portal, and an official [browser extension](https://github.com/lubusIN/frappe-vault-browser-extension).
 - [Frappe ReST API Wrapper](https://github.com/pifabs/restipie) - Build custom ReST api's on top of Frappe.
 - [Frappe System Monitor](https://github.com/mymi14s/frappe_system_monitor) - Web interface for webserver running processes and system utilization (RAM, CPU, Disk)
 - [Frappe Web Push](https://github.com/meichthys/frappe_web_push) - Enables native local browser toast notifications without the need for remote servers like firebase or frappe-cloud
@@ -311,6 +312,8 @@ It is built for teams that already use ERPNext and want a practical assistant in
 - [Frappe Schema JSON Diff](https://github.com/Robproject/fsjd) - CI tool for showing any schema changes between commits.
 - [Frappe Test Runner](https://marketplace.visualstudio.com/items?itemName=AnkushMenat.frappe-test-runner) - VS Code extension to run Frappe tests with single keybind.
 - [Frappe UI](https://github.com/frappe/frappe-ui) - A set of components and utilities for rapid UI development.
+- [Frappe Local](https://github.com/lubusIN/frappe-local) - Cross-platform desktop GUI for managing local Frappe benches and sites powered by Podman and Caddy.
+- [Frappe Playground](https://github.com/lubusIN/frappe-playground) - Run Frappe Framework entirely in the browser via Pyodide and WebAssembly with zero server setup.
 - [Frappe-Manager (fm)](https://github.com/rtCamp/Frappe-Manager) - A powerful CLI tool to streamline the development and deployment of Frappe and ERPNext applications using Docker. Features quick environment setup, multi-bench/site management, VSCode integration, and production-ready SSL support—all from the command line.
 - [frappe_test.vim](https://github.com/ankush/frappe_test.vim) - Running Frappe unit tests at speed of thought.
 - [FrappeAPI](https://github.com/0xsirsaif/frappeapi) - Provides FastAPI-style API development for Frappe, enabling modern path-based routing.
