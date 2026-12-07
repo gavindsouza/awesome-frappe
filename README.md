@@ -219,6 +219,7 @@ _Apps that showcase the power of the Frappe Framework_
 
 #### Integrations
 
+- [AllRatesToday Exchange Rates](https://github.com/AllRates-Today/allratestoday-frappe) - Loads official exchange rates (RBI/FBIL, CBIC customs, ECB or another central bank) or live market rates into ERPNext Currency Exchange records on a daily schedule.
 - [Dash Integration](https://github.com/pipech/frappe-plotly-dash) - Build analytical web apps through the Desk with @plotly's [Dash](https://github.com/plotly/dash).
 - [DATEV Integration](https://github.com/alyf-de/erpnext_datev) - Integration between ERPNext and DATEV.
 - [Discourse SSO Integration](https://github.com/shridarpatil/frappe_discourse) - Simple frappe app to setup Single sign-on for Discourse.
