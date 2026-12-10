@@ -380,6 +380,7 @@ _Resources allowing you to deploy Frappe apps with your favourite toolset_
 - [Frappe Operator](https://github.com/vyogotech/frappe-operator) - Kubernetes operator for automated deployment and management of Frappe/ERPNext.
 - [Frappista](https://github.com/vyogotech/frappista) - Pre-baked Frappe/ERPNext images designed for quick trials and simplified development workloads. High-performance, bootable containers that include a pre-configured site for immediate use.
 - [Helm Chart](https://helm.erpnext.com/) - Kubernetes Helm Chart for ERPNext.
+- [PDFKiln](https://github.com/pdfkiln/pdfkiln) - Drop-in replacement for wkhtmltopdf on a current Chromium, with a signed APT repository for Ubuntu and Debian.
 
 ### Other Clients
 
