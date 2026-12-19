@@ -194,6 +194,7 @@ _Apps that showcase the power of the Frappe Framework_
 - [Paymob Integration](https://github.com/NotAbdelrahmanelsayed/paymob_integration) - Lets customers pay ERPNext invoices via Paymob (card/wallet). Webhook-verified payments auto-create Payment Entries and reconcile Payment Requests — no manual marking-as-paid.
 - [Paystack Integration](https://github.com/mymi14s/frappe_paystack) - Paystack Payment Gateway Integration for Frappe.
 - [Razorpay Integration](https://github.com/frappe/razorpay_integration) - Razorpay Integration for Frappe.
+- [Stapleport Collect](https://github.com/ZWJKFLC/stapleport_collect) - Accept USDT for USD and EUR sales invoices through ERPNext 15 Payment Requests, with a test mode.
 - [SumUp Integration](https://github.com/Rocket-Quack/erpnext_sumup) - This App is an SumUP integration for ERPNext POS. Initiate card payments directly via the POS interface, check status, and post transactions cleanly in ERPNext for fast, reliable checkout.
 - [WalletE](https://github.com/ruknsoftware/WalletE) - Comprehensive electronic wallet solution integrated with ERPNext for customer wallet management, loyalty, and digital payment workflows.
 
