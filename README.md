@@ -356,6 +356,7 @@ It is built for teams that already use ERPNext and want a practical assistant in
 - [Frappe MCP](https://github.com/frappe/mcp) - Allows Frappe apps to function as MCP servers.
 - [Frappe Skills](https://github.com/frappe/skills) - A collection of agent skills for building Frappe Framework applications, plus general code-style and UI design skills.
 - [HUF AI](https://github.com/tridz-dev/huf) - Open-source AI infrastructure for any app. Build multi-agent solutions, automate AI driven deterministic workflows, and keep your data under your control.
+- [I Love Purchasing](https://github.com/LancasterAgentic/ilovepurchasing-erpnext) - Open-source MIT connector linking ERPNext inventory, suppliers, and purchase orders to I Love Purchasing for demand forecasting, reorder proposals, and remote MCP workflows.
 - [MCP ERPNext](https://github.com/Casys-AI/mcp-erpnext) - MCP server for ERPNext with 97 tools across 11 categories and 7 interactive UI viewers. Zero-config setup via npx.
 - [Pacioli](https://github.com/john-broadway/pacioli) - Governance layer that makes it safe to let AI agents or any automation touch your ERPNext books. Scoped deny-biased tokens, plan-prove-record workflow, immutable audit trail. Works over MCP, A2A and REST
 
