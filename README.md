@@ -386,6 +386,7 @@ _Resources allowing you to deploy Frappe apps with your favourite toolset_
 _Clients built for the Frappe Framework, other than the standard browser view Desk_
 
 - [AdminLTE](https://github.com/mymi14s/frappevue_adminlte) - Vue-based AdminLTE dashboard for Frappe and ERPNext.
+- [Bude Suite](https://github.com/BUDEGlobalEnterprise/bude-suite) - GPL-3.0 Frappe app that serves as the API layer for four ERPNext mobile clients: barcode/RFID inventory, HR, field sales and helpdesk. Android and web builds are available in its releases.
 - [Mobile](https://github.com/frappe/mobile) - Mobile App for Frappe built on Dart. _[Version 13+]_
 
 ### Resources
